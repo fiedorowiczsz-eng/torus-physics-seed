@@ -1,0 +1,504 @@
+[
+  {
+    "file": "38_FREEZE.sha256",
+    "frozen_sha256": "80a73523051623262f16139a24f60af1105e6913ecd39d8cc1797df67bd1ab90",
+    "public_sha256": "80a73523051623262f16139a24f60af1105e6913ecd39d8cc1797df67bd1ab90",
+    "changes": [],
+    "protocol": "1B",
+    "role": "frozenCodeManifest",
+    "frozen_bytes": 603,
+    "public_bytes": 603
+  },
+  {
+    "file": "38_PROTOKOL_PRZEDREJESTRACJA_MONOPOL.md",
+    "frozen_sha256": "1337626253e28d5e589d5950fa832c33c35c52bff66d88d750d5280896608baa",
+    "public_sha256": "1337626253e28d5e589d5950fa832c33c35c52bff66d88d750d5280896608baa",
+    "changes": [],
+    "protocol": "1B",
+    "role": "protocol",
+    "frozen_bytes": 21276,
+    "public_bytes": 21276
+  },
+  {
+    "file": "39_RAPORT_WYNIKI_PRZEBIEGU_MONOPOL.md",
+    "frozen_sha256": "224452970b4ffc76f9646670f8aef710baf63b04e217aeae90ada7a1b4ad2c4c",
+    "public_sha256": "0ab94f1c9d1562661018904a4222b353bb761fa1a1a6b34630704221642d0343",
+    "changes": [
+      {
+        "line": 7,
+        "reason": "private folder"
+      }
+    ],
+    "protocol": "1B",
+    "role": "report",
+    "frozen_bytes": 9234,
+    "public_bytes": 9231
+  },
+  {
+    "file": "39_RUN_SHA256.txt",
+    "frozen_sha256": "62c5b6c79be5871168be536315d7fbebf2a3aeb1f533060e4f413a66078b1c1a",
+    "public_sha256": "62c5b6c79be5871168be536315d7fbebf2a3aeb1f533060e4f413a66078b1c1a",
+    "changes": [],
+    "protocol": "1B",
+    "role": "runManifest",
+    "frozen_bytes": 4130,
+    "public_bytes": 4130
+  },
+  {
+    "file": "39_results.json",
+    "frozen_sha256": "c1c56588964775deac9faae77bd296942d4b51c99eab56b994ef2cfd86d11a0d",
+    "public_sha256": "c1c56588964775deac9faae77bd296942d4b51c99eab56b994ef2cfd86d11a0d",
+    "changes": [],
+    "protocol": "1B",
+    "role": "results",
+    "frozen_bytes": 42389,
+    "public_bytes": 42389
+  },
+  {
+    "file": "43_FREEZE_V2.sha256",
+    "frozen_sha256": "2ec3bf80ebbd271e86383f4193d37b1fe3b5c7d663d1748f25b0ecaf8b589ae3",
+    "public_sha256": "2ec3bf80ebbd271e86383f4193d37b1fe3b5c7d663d1748f25b0ecaf8b589ae3",
+    "changes": [],
+    "protocol": "2B",
+    "role": "frozenCodeManifest",
+    "frozen_bytes": 438,
+    "public_bytes": 438
+  },
+  {
+    "file": "43_PROTOKOL_V2_MONOPOL.md",
+    "frozen_sha256": "0d05740ca43aac083cf50966782c3565e9a08690731b3553432e420ec1da770e",
+    "public_sha256": "0d05740ca43aac083cf50966782c3565e9a08690731b3553432e420ec1da770e",
+    "changes": [],
+    "protocol": "2B",
+    "role": "protocol",
+    "frozen_bytes": 10389,
+    "public_bytes": 10389
+  },
+  {
+    "file": "44_RAPORT_V2_MONOPOL.md",
+    "frozen_sha256": "9f0fc6981fa245c6cdcfa925e581f0ba0e95e708a50b249f337097c9ce76b959",
+    "public_sha256": "c696c2a5bf822935db6a4f228795748f5f63e2fd4ed85c6f6aff57e3e9ad2fbf",
+    "changes": [
+      {
+        "line": 153,
+        "reason": "private folder"
+      }
+    ],
+    "protocol": "2B",
+    "role": "report",
+    "frozen_bytes": 14578,
+    "public_bytes": 14575
+  },
+  {
+    "file": "44_RUN_V2_SHA256.txt",
+    "frozen_sha256": "5dc5a33b3be65381f27997b241028f1a95149920e7bd330e6057b2ec4676722a",
+    "public_sha256": "5dc5a33b3be65381f27997b241028f1a95149920e7bd330e6057b2ec4676722a",
+    "changes": [],
+    "protocol": "2B",
+    "role": "runManifest",
+    "frozen_bytes": 1786,
+    "public_bytes": 1786
+  },
+  {
+    "file": "44_results_v2.json",
+    "frozen_sha256": "693c8551c13bb12e7f22268f81b099e888413803a87a66fbefa93172a2bcc5dc",
+    "public_sha256": "693c8551c13bb12e7f22268f81b099e888413803a87a66fbefa93172a2bcc5dc",
+    "changes": [],
+    "protocol": "2B",
+    "role": "results",
+    "frozen_bytes": 21860,
+    "public_bytes": 21860
+  },
+  {
+    "file": "55_FREEZE_3B.sha256",
+    "frozen_sha256": "b1f1d35e40d9c8a4c14b4bebd7ac2c63fcc379a1b405ec9618b880f7b7670179",
+    "public_sha256": "b1f1d35e40d9c8a4c14b4bebd7ac2c63fcc379a1b405ec9618b880f7b7670179",
+    "changes": [],
+    "protocol": "3B",
+    "role": "frozenCodeManifest",
+    "frozen_bytes": 771,
+    "public_bytes": 771
+  },
+  {
+    "file": "55_PROTOKOL_3B_MC4D.md",
+    "frozen_sha256": "a741ce69c3925d171e88986378c985c6d8cf1d5f0e73c9eb779a7d77df03ae41",
+    "public_sha256": "1d818282838e42df4b12c2178f6016497543b5ff3eb6196ffc6a4e76706e673c",
+    "changes": [
+      {
+        "line": 3,
+        "reason": "private correspondence or task routing"
+      },
+      {
+        "line": 196,
+        "reason": "private folder"
+      }
+    ],
+    "protocol": "3B",
+    "role": "protocol",
+    "frozen_bytes": 17218,
+    "public_bytes": 17136
+  },
+  {
+    "file": "56_RAPORT_3B_MC4D.md",
+    "frozen_sha256": "05fa4b5533394c8192396a5a5e70bb64cfc449e0dddbd36c34a6eef888e4a412",
+    "public_sha256": "792913413a01d32388c497b41959140b8c6052dde43542f9502ce47e4ec0ed48",
+    "changes": [
+      {
+        "line": 217,
+        "reason": "private folder"
+      },
+      {
+        "line": 221,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 222,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 223,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 224,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 225,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 226,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 227,
+        "reason": "storage identifier"
+      }
+    ],
+    "protocol": "3B",
+    "role": "report",
+    "frozen_bytes": 18031,
+    "public_bytes": 17972
+  },
+  {
+    "file": "56_RUN_3B_SHA256.txt",
+    "frozen_sha256": "083a5df39c2dcb84b8048b49ace3c8ad22f8f3da17bf3afcf9e82cb46498b4c2",
+    "public_sha256": "083a5df39c2dcb84b8048b49ace3c8ad22f8f3da17bf3afcf9e82cb46498b4c2",
+    "changes": [],
+    "protocol": "3B",
+    "role": "runManifest",
+    "frozen_bytes": 6038,
+    "public_bytes": 6038
+  },
+  {
+    "file": "56_results_3b.json",
+    "frozen_sha256": "d8f86aa69c0cf3aaefcef20ec67349e765919173dc3ff4879206528ea765380c",
+    "public_sha256": "d8f86aa69c0cf3aaefcef20ec67349e765919173dc3ff4879206528ea765380c",
+    "changes": [],
+    "protocol": "3B",
+    "role": "results",
+    "frozen_bytes": 26486,
+    "public_bytes": 26486
+  },
+  {
+    "file": "66_FREEZE_4B.sha256",
+    "frozen_sha256": "017a27a20e713550884a1e96957ff9a24bb64d4bf82e389bbde11638e9a853af",
+    "public_sha256": "017a27a20e713550884a1e96957ff9a24bb64d4bf82e389bbde11638e9a853af",
+    "changes": [],
+    "protocol": "4B",
+    "role": "frozenCodeManifest",
+    "frozen_bytes": 511,
+    "public_bytes": 511
+  },
+  {
+    "file": "66_PROTOKOL_4B_OPTICAL_EM.md",
+    "frozen_sha256": "06d034d394bb76e81037a99d0c41115e155123158e133c4d532dd03dbcbdb28f",
+    "public_sha256": "63362e74ec5e175c5cd78196b811380fad4518b22c8eda06130c01d550323ff3",
+    "changes": [
+      {
+        "line": 3,
+        "reason": "private correspondence or task routing"
+      },
+      {
+        "line": 254,
+        "reason": "private folder"
+      }
+    ],
+    "protocol": "4B",
+    "role": "protocol",
+    "frozen_bytes": 22256,
+    "public_bytes": 22148
+  },
+  {
+    "file": "67_RAPORT_4B_OPTICAL_EM.md",
+    "frozen_sha256": "0c384780353ab7b71576416b871a313037855ace6087e421c6784234a86d4325",
+    "public_sha256": "7986ae173b407f2c2b40b407a30033c236594621805108f4e1c4de0c44b7a991",
+    "changes": [
+      {
+        "line": 3,
+        "reason": "private correspondence or task routing"
+      },
+      {
+        "line": 6,
+        "reason": "device labels"
+      },
+      {
+        "line": 275,
+        "reason": "private folder"
+      }
+    ],
+    "protocol": "4B",
+    "role": "report",
+    "frozen_bytes": 24622,
+    "public_bytes": 24536
+  },
+  {
+    "file": "67_RUN_4B_SHA256.txt",
+    "frozen_sha256": "bb53a0a14172dd954e89d91d287a59bb9a40548b8cde692f9e6ae6b6b248753b",
+    "public_sha256": "bb53a0a14172dd954e89d91d287a59bb9a40548b8cde692f9e6ae6b6b248753b",
+    "changes": [],
+    "protocol": "4B",
+    "role": "runManifest",
+    "frozen_bytes": 5202,
+    "public_bytes": 5202
+  },
+  {
+    "file": "67_results_4b.json",
+    "frozen_sha256": "1d43397db77955c18997a7ece627d55af303b1e07a033643a25b3e02a5680f6b",
+    "public_sha256": "1d43397db77955c18997a7ece627d55af303b1e07a033643a25b3e02a5680f6b",
+    "changes": [],
+    "protocol": "4B",
+    "role": "results",
+    "frozen_bytes": 13640,
+    "public_bytes": 13640
+  },
+  {
+    "file": "80_FREEZE_5B.sha256",
+    "frozen_sha256": "13f8429daa65100ea86c969305d170e10c0edc25a32cab90c9411797f52d2c90",
+    "public_sha256": "13f8429daa65100ea86c969305d170e10c0edc25a32cab90c9411797f52d2c90",
+    "changes": [],
+    "protocol": "5B",
+    "role": "frozenCodeManifest",
+    "frozen_bytes": 896,
+    "public_bytes": 896
+  },
+  {
+    "file": "80_PROTOKOL_5B_UNIFIKACJA_EYMH.md",
+    "frozen_sha256": "5a096cceec54bc4d5fea5c5109ccad8019c8c57118549a943ee2e0fe07b9a0a8",
+    "public_sha256": "3ae68c2d38ade6f0f351cb12612c17d604b4debc49de6805e4d956906db36833",
+    "changes": [
+      {
+        "line": 5,
+        "reason": "private correspondence or task routing"
+      },
+      {
+        "line": 19,
+        "reason": "private folder"
+      }
+    ],
+    "protocol": "5B",
+    "role": "protocol",
+    "frozen_bytes": 18576,
+    "public_bytes": 18369
+  },
+  {
+    "file": "81_RAPORT_5B_UNIFIKACJA_EYMH.md",
+    "frozen_sha256": "29daf2ac870bb60ff741a93ffbf7716c46fae3356778764c4e723f954a2d99e0",
+    "public_sha256": "2e4783ccba74a6d188c8f02ee52055a6ba61226f1c6951018f7cc934e48b5653",
+    "changes": [
+      {
+        "line": 3,
+        "reason": "private correspondence or task routing"
+      },
+      {
+        "line": 6,
+        "reason": "device labels"
+      },
+      {
+        "line": 318,
+        "reason": "private folder"
+      },
+      {
+        "line": 322,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 323,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 324,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 325,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 326,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 327,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 328,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 329,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 330,
+        "reason": "storage identifier"
+      }
+    ],
+    "protocol": "5B",
+    "role": "report",
+    "frozen_bytes": 28971,
+    "public_bytes": 28713
+  },
+  {
+    "file": "81_RUN_5B_SHA256.txt",
+    "frozen_sha256": "49ef92cebc323c5913bcf4a29e4c7fb53113a5128163477e256a4ba0ba24d71a",
+    "public_sha256": "49ef92cebc323c5913bcf4a29e4c7fb53113a5128163477e256a4ba0ba24d71a",
+    "changes": [],
+    "protocol": "5B",
+    "role": "runManifest",
+    "frozen_bytes": 4641,
+    "public_bytes": 4641
+  },
+  {
+    "file": "81_results_5b.json",
+    "frozen_sha256": "e4181b96c304fd32c924f19398019938315db7a2fecab46cb6543448a5ecdf52",
+    "public_sha256": "e4181b96c304fd32c924f19398019938315db7a2fecab46cb6543448a5ecdf52",
+    "changes": [],
+    "protocol": "5B",
+    "role": "results",
+    "frozen_bytes": 21169,
+    "public_bytes": 21169
+  },
+  {
+    "file": "88_FREEZE_6B.sha256",
+    "frozen_sha256": "d1b0e3fd89e9c2ecf0b0a5fd8ca5ea307de297b137e9f67a4af42164258492d9",
+    "public_sha256": "d1b0e3fd89e9c2ecf0b0a5fd8ca5ea307de297b137e9f67a4af42164258492d9",
+    "changes": [],
+    "protocol": "6B",
+    "role": "frozenCodeManifest",
+    "frozen_bytes": 955,
+    "public_bytes": 955
+  },
+  {
+    "file": "88_PROTOKOL_6B_MAGNETISM_REDSHIFT.md",
+    "frozen_sha256": "4b6c4b7d6b75eb22b5e61f69ff8273473d3daa0b2682a4f2e5d6f89db0afe5f9",
+    "public_sha256": "faa6c2bd17d7ea34e4a9fa094dbb11c59197bb426218788c8abb7151f0cfb069",
+    "changes": [
+      {
+        "line": 3,
+        "reason": "private attribution"
+      },
+      {
+        "line": 4,
+        "reason": "private correspondence or task routing"
+      },
+      {
+        "line": 5,
+        "reason": "private attribution"
+      },
+      {
+        "line": 276,
+        "reason": "private folder"
+      }
+    ],
+    "protocol": "6B",
+    "role": "protocol",
+    "frozen_bytes": 20156,
+    "public_bytes": 19931
+  },
+  {
+    "file": "89_RAPORT_6B_MAGNETISM_REDSHIFT.md",
+    "frozen_sha256": "b5092bbd95d3c0a458ff538fcdd2b78f41184a4efdc78516ae4c44229ef04c43",
+    "public_sha256": "45a2fb495c9abd7aa481ccc82d393bde2baed2d8433d56b649706943c0b5f1e6",
+    "changes": [
+      {
+        "line": 3,
+        "reason": "private correspondence or task routing"
+      },
+      {
+        "line": 14,
+        "reason": "device labels"
+      },
+      {
+        "line": 482,
+        "reason": "private folder"
+      },
+      {
+        "line": 484,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 485,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 486,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 487,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 488,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 489,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 490,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 491,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 492,
+        "reason": "storage identifier"
+      },
+      {
+        "line": 493,
+        "reason": "storage identifier"
+      }
+    ],
+    "protocol": "6B",
+    "role": "report",
+    "frozen_bytes": 44423,
+    "public_bytes": 44126
+  },
+  {
+    "file": "89_RUN_6B_SHA256.txt",
+    "frozen_sha256": "f94e7ed27a57f92ba69e00270dd139233ae7a04b0dd4479f480c64917fb56040",
+    "public_sha256": "f94e7ed27a57f92ba69e00270dd139233ae7a04b0dd4479f480c64917fb56040",
+    "changes": [],
+    "protocol": "6B",
+    "role": "runManifest",
+    "frozen_bytes": 4952,
+    "public_bytes": 4952
+  },
+  {
+    "file": "89_results_6b.json",
+    "frozen_sha256": "468a6eca146ec8c6f1e0ed619dfcb59a0d36be2bc75c626ff2125530a8f643ac",
+    "public_sha256": "468a6eca146ec8c6f1e0ed619dfcb59a0d36be2bc75c626ff2125530a8f643ac",
+    "changes": [],
+    "protocol": "6B",
+    "role": "results",
+    "frozen_bytes": 52764,
+    "public_bytes": 52764
+  }
+]

@@ -1,0 +1,164 @@
+name = "SeedStarter"
+version = "1.0.0"
+defaultTargets = ["SeedStarter"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "SeedStarter"
+moreLeanArgs = ["-DwarningAsError=true"]
+roots = ["SeedCore.L0_Seed", "SeedCore.L1_Clock12_60", "SeedCore.L2_Memory240", "SeedCore.L3_LinkTransport", "SeedCore.Gates", "SeedCore.Spine", "SeedCore.Bridges.Condense_SEED04_ClockAndTurn_Bridge", "SeedCore.Bridges.Book_LekcjaModulo_CircleBridge", "SeedCore.Bridges.Condense_CanonicalCharts_Bridge", "SeedCore.Bridges.Hilbert_PauliQubit_Bridge", "SeedCore.Bridges.Condense_SEEDFields_FourierSpin_Bridge", "SID_Canonical.Act0_UnifiedPrimitives", "SeedCore.Bridges.Matter_InvariantMass_Bridge", "SeedAlternatives", "Plane", "Pulse", "Channel", "Readout", "Radial", "Hermitian", "Distances", "Orientation", "BeamIndex", "Tangent", "Clock85", "Geometry85", "Angular", "Motion", "Scales", "Orbit", "Resonance", "Frames", "Gram", "LinearChannels", "TypedRules", "ReferencePulse", "ReferenceRules", "SeedStarter", "Leaves.M12_ConditionalFieldProbe", "SeedCore.Bridges.TDM240_CoexistingSites_Discharge", "SeedCore.Bridges.TDM240_CoupledEcho_VacuumBridge", "SeedCore.Bridges.TDM240_ThreeAxisGaugeEcho_Bridge", "SeedCore.Bridges.TDM240_GlobalTransport_Bridge", "SeedCore.Bridges.TDM240_GaussFeedback_Bridge", "ThirdPrime", "NeutralFlow", "RectangularFlux", "MatchingFlux", "MinimumFlow", "SelectedBox", "PulseExcess", "FieldAction", "BoxAction", "CoreAnchors85", "GateDischarge85", "CheckAnchors85", "SeedCore.L4_DiracMaxwellBridge"]
+
+[[lean_lib]]
+name = "SeedCoreV2"
+moreLeanArgs = ["-DwarningAsError=true"]
+roots = [
+  "SeedCore.Bridges.TDM240_ContinuumDiracWalk_Bridge",
+  "SeedCore.Bridges.Gravity_ClockRedshift_Bridge",
+  "SeedCore.Bridges.Matter_BandMass_Bridge",
+  "SeedCore.Bridges.Matter_ChangingGeometry_Bridge",
+  "SeedCore.Bridges.Matter_ClockDirac_Bridge",
+  "SeedCore.Bridges.Matter_ClockInertia_Bridge",
+  "SeedCore.Bridges.Matter_DelayGeometry_Bridge",
+  "SeedCore.Bridges.Matter_GeometricGap_Bridge",
+  "SeedCore.Bridges.Matter_Inertia_Bridge",
+  "SeedCore.Bridges.Matter_RestFrame_Bridge",
+  "SeedCore.Bridges.Matter_SelfClock_Bridge",
+  "SeedCore.Bridges.Matter_SpatialMode_Bridge",
+  "SeedCore.Bridges.Matter_ThreeAxisBand_Bridge",
+  "SeedCore.Bridges.Matter_WalkGenerator_Bridge",
+  "SeedCore.Bridges.TDM240_BrickwallGenerator_Bridge",
+  "SeedCore.L0_Abstract",
+  "SeedCore.L0_SpinorLorentz",
+  "SeedCore.L3_LatticeHodge",
+  "SeedCore.L3_LatticeNonAbelian",
+  "SeedCore.L3_SL2CGravity",
+  "SeedCore.L4_DiracWilsonMaxwell",
+  "SeedCore.L4_DiracWilsonConservation",
+  "SeedCore.L4_DiracWilsonWellPosed",
+  "SeedCore.L4_ClockDiracWilson",
+  "SeedCore.L5_DiracMaxwellPhysics",
+  "SeedCore.L5_DiracMaxwellTwoSpecies",
+  "SeedCore.L5_DiscreteIntegrator",
+  "SeedCore.L5_SU3YangMillsDynamics",
+  "SeedCore.L5_DiscreteConsistency",
+  "SeedCore.L5_CoulombAndGreen",
+  "SeedCore.L5_SpinMagneticAndNoether",
+  "SeedCore.L5_SeedLorentzLinks",
+  "SeedCore.L5_BlochHiggsJackiwRebbi",
+  "SeedCore.L5_MonopoleChargeBianchi",
+  "SeedCore.L5_GeorgiGlashowSpectrum",
+  "SeedCore.L5_MonopoleBianchiBridge",
+  "SeedCore.L5_WilsonLoopsAndConfinementBase",
+  "SeedCore.L5_THooftProjectionAndDirac1D",
+  "SeedCore.L5_Euclidean4DWilsonMC",
+  "SeedCore.L5_THooftProjectorAndResidualU1",
+  "SeedCore.L5_JR3DSymmetriesAnd4DBeta",
+  "SeedCore.L5_BargmannPhaseAndBlochFiber",
+  "SeedCore.L5_SUNConfinementAndOpticalMetric",
+  "SeedCore.L5_BargmannChargeAndTwistedJR",
+  "SeedCore.L5_WeakFieldOpticsIntegrals",
+  "SeedCore.L5_BargmannCounterexampleAndOpticsLink",
+  "SeedCore.L5_OpticalMaxwellLattice",
+  "SeedCore.L5_DiscreteOpticalInvariants",
+  "SeedCore.L5_OpticalStabilityAndRemainder",
+  "SeedCore.L5_SharpCFLAndFermatRay",
+  "SeedCore.L5_CFLInstabilityAndNonlinearFermat",
+  "SeedCore.L5_UnifiedEYMHPlebanski",
+  "SeedCore.L5_BPSIntegralAndRNAsymptotics",
+  "SeedCore.L5_CurvedJRAndLandauG2",
+  "SeedCore.L5_LandauAbsAndHellmannFeynman",
+  "SeedCore.L5_SpinorLLLAndChiralHF",
+  "SeedCore.L5_SolitonNoGo",
+  "SeedCore.L6_UnifiedGates",
+  "SeedCore.L7_SeedUniverse",
+  "SeedCore.L8_LegacyCompat",
+  "SeedCore.L0_SU2Characterization",
+  "SeedCore.L6_UnifiedGatesV2",
+  "SeedCore.L7_OneFlowTrajectory",
+  "SeedCore.L4_DiracKramersAndWilsonSelection",
+  "SeedCore.L5_HiggsSelectionAndDerrickScale",
+  "SeedCore.L5_DiracQuantizationAndColorCenter",
+  "SeedCore.L0_RayActionAndPhaseSymmetry",
+  "SeedCore.L1_GeometricExtremaToClock",
+  "SeedCore.L2_DirectionHistoryMemory",
+  "SeedCore.L5_TransverseMaxwellAndOpticsImpact",
+  "SeedCore.L5_FockSphereAndMadelungBounds",
+  "SeedCore.L0_HilbertExchangeAndFlavorBounds",
+  "SeedCore.L1_AxisSamplingAndDimension",
+  "SeedCore.L2_OddAxisObstructionAndSheets",
+  "SeedCore.L3_BondTransferAndWeightedLaplacian",
+  "SeedCore.L5_BargmannTriangleAndKoideNoGo",
+  "SeedCore.L1_PhaseSplitAndPeriodSignature",
+  "SeedCore.L2_HistoryCoding240",
+  "SeedCore.L2_OptimalPackingAndTetraReadout",
+  "SeedCore.L3_GraphPhaseReductionAndFaceSigns",
+  "SeedCore.L5_LinearChargeProbeAndDipoleBounds",
+  "SeedCore.L3_R63Hodge",
+  "SeedCore.L5_R63Optical",
+  "SeedCore.L5_HopfEmbedding",
+  "SeedCore.L5_JRChiralReduction",
+  "SeedCore.L5_JRCurrent",
+  "SeedCore.L5_EmbeddedJRMaxwell",
+  "SeedCore.L5_SeedSelectionHypotheses",
+  "SeedCore.L7_UnifiedArchitecture",
+  "SeedCore.L5_BPSProfiles",
+  "SeedCore.L5_BPSTail",
+  "SeedCore.L5_BPSHedgehog",
+  "SeedCore.L5_BPSConnection",
+  "SeedCore.L5_BPSMinimum3D",
+  "SeedCore.L5_BPSLocalization",
+  "SeedCore.L5_SO4Lie",
+  "SeedCore.L5_SO4Spin",
+  "SeedCore.L5_SO4Shell",
+  "SeedCore.L5_CoulombCasimir",
+  "SeedCore.L5_HydrogenOperator",
+  "SeedCore.L5_HydrogenLevels",
+  "SeedCore.L6_LocalConsistency",
+  "SeedCore.L6_FourierSymbols",
+  "SeedCore.L6_LinearContinuum",
+  "SeedCore.L6_LinearGauss",
+  "SeedCore.L6_VariantB",
+  "SeedCore.L6_NonlinearCoupledContinuumGate",
+  "SeedCore.L6_StandingModes",
+  "SeedCore.L6_LocalizationCriterion",
+  "SeedCore.L7_CanonicalFlow",
+  "SeedCore.L7_MeshCauchy",
+  "SeedCore.L7_BlockPassage",
+  "SeedCore.L7_SpatialCriterion",
+  "SeedCore.L7_NeutralTrace",
+  "SeedCore.L7_UnifiedArchitectureV4",
+  "SeedCoreV2",
+]
+
+[[lean_lib]]
+name = "SeedCoreV2Registry"
+moreLeanArgs = ["-DwarningAsError=true"]
+roots = ["SeedCoreV2Registry"]
+
+[[lean_lib]]
+name = "SeedCoreV2PortalIndex"
+moreLeanArgs = ["-DwarningAsError=true"]
+roots = ["SeedCoreV2PortalIndex"]
+
+[[lean_lib]]
+name = "SeedExtensions"
+moreLeanArgs = ["-DwarningAsError=true"]
+roots = [
+  "SeedCore.L5_LatticeQCD",
+  "SeedCore.L5_ElectroweakChiral",
+  "SeedCore.L5_SolitonAndDerrick",
+  "SeedCore.L5_LatticeGravityGEM",
+  "SeedExtensions",
+]
+
+[[lean_lib]]
+name = "SeedArithmetic"
+moreLeanArgs = ["-DwarningAsError=true"]
+roots = [
+  "SeedArithmetic",
+]

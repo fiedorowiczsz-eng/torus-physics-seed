@@ -1,0 +1,31 @@
+Torus Physics — SEED v4.0
+Copyright 2026 Szymon Fiedorowicz
+
+The following licenses apply by file and content. They do not give a
+choice of two licenses for the same work.
+
+Apache License, Version 2.0 (SPDX Apache-2.0)
+
+    All project Lean sources (*.lean), Python and shell scripts,
+    lakefile.toml, lake-manifest.json, lean-toolchain, .gitattributes
+    and .gitignore. See LICENSE-APACHE.
+
+Creative Commons Attribution 4.0 International (SPDX CC-BY-4.0)
+
+    Original documentation, README.md, descriptive citation metadata,
+    numerical records and reports in numerics-public/, the numerical
+    copy map, portal catalogue data and checksum lists, to the extent
+    protected by applicable rights. See LICENSE-CC-BY-4.0.
+
+    For attribution, identify Szymon Fiedorowicz, Torus Physics:
+    SEED v4.0, version 4.0.0, the source if available and the license
+    https://creativecommons.org/licenses/by/4.0/. Indicate changes.
+    The supplied copy map records privacy edits to ten descriptions.
+
+Archives preserve the licenses of the files they contain. Embedded
+excerpts of project code retain Apache-2.0. Third-party material,
+including Lean, Mathlib and the other dependencies named in the Lake
+manifest, retains its respective terms. No rights in third-party works
+are granted by this notice. The standard license texts retain their
+own terms.
+

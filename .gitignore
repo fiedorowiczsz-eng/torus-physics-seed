@@ -1,0 +1,5 @@
+/.lake/
+__pycache__/
+*.py[cod]
+.DS_Store
+/portal_manifest_33B.json

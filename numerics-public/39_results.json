@@ -1,0 +1,1663 @@
+{
+ "summary": {
+  "01": "FAIL",
+  "04": "PASS",
+  "08": "FAIL",
+  "20": "PASS",
+  "29": "PASS",
+  "B": "FAIL"
+ },
+ "criteria": {
+  "29": [
+   {
+    "id": "R29a.dispersion",
+    "desc": "max |omega - 2 sin(k/2)| / (2 sin(k/2)) over photon modes",
+    "value": 6.10557690594835e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29a.gap",
+    "desc": "photon gap mu from mean(omega^2 - 4 sin^2(k/2)); pass mu <= max and |mu^2| <= max; falsified if mu > falsify",
+    "value": {
+     "mu": 0.004376872458339344,
+     "mu2": 1.9157012516569493e-05
+    },
+    "threshold": {
+     "mu_max": 0.005,
+     "mu2_abs_max": 2.5e-05,
+     "falsify": 0.02
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R29a.speed",
+    "desc": "|omega/k - 1| at the lowest k",
+    "value": 0.00038826741613462445,
+    "threshold": 0.002,
+    "status": "PASS"
+   },
+   {
+    "id": "R29a.W",
+    "desc": "massive partner: max rel. deviation from sqrt(m_W^2 + 4 sin^2(k/2)); W gap / v - 1",
+    "value": {
+     "max_rel_dev": 7.769269560652418e-05,
+     "gap_over_v_minus_1": 1.6390130518129098e-05
+    },
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29a.energy",
+    "desc": "relative energy drift",
+    "value": 0.0002880054608887399,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29b.dispersion",
+    "desc": "max |omega - 2 sin(k/2)| / (2 sin(k/2)) over photon modes",
+    "value": 6.105584568472527e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29b.gap",
+    "desc": "photon gap mu from mean(omega^2 - 4 sin^2(k/2)); pass mu <= max and |mu^2| <= max; falsified if mu > falsify",
+    "value": {
+     "mu": 0.004376872905605938,
+     "mu2": 1.9157016431827368e-05
+    },
+    "threshold": {
+     "mu_max": 0.005,
+     "mu2_abs_max": 2.5e-05,
+     "falsify": 0.02
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R29b.speed",
+    "desc": "|omega/k - 1| at the lowest k",
+    "value": 0.00038826724414431357,
+    "threshold": 0.002,
+    "status": "PASS"
+   },
+   {
+    "id": "R29b.W",
+    "desc": "massive partner: max rel. deviation from sqrt(m_W^2 + 4 sin^2(k/2)); W gap / v - 1",
+    "value": {
+     "max_rel_dev": 7.769250383355593e-05,
+     "gap_over_v_minus_1": 1.6389576183772903e-05
+    },
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29b.energy",
+    "desc": "relative energy drift",
+    "value": 0.00028800546088732215,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29c.dispersion",
+    "desc": "max |omega - 2 sin(k/2)| / (2 sin(k/2)) over photon modes",
+    "value": 6.105600560060684e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29c.gap",
+    "desc": "photon gap mu from mean(omega^2 - 4 sin^2(k/2)); pass mu <= max and |mu^2| <= max; falsified if mu > falsify",
+    "value": {
+     "mu": 0.004376881014507422,
+     "mu2": 1.9157087415155524e-05
+    },
+    "threshold": {
+     "mu_max": 0.005,
+     "mu2_abs_max": 2.5e-05,
+     "falsify": 0.02
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R29c.speed",
+    "desc": "|omega/k - 1| at the lowest k",
+    "value": 0.0003882665416938824,
+    "threshold": 0.002,
+    "status": "PASS"
+   },
+   {
+    "id": "R29c.W",
+    "desc": "massive partner: max rel. deviation from sqrt(m_W^2 + 4 sin^2(k/2)); W gap / v - 1",
+    "value": {
+     "max_rel_dev": 7.769270922299502e-05,
+     "gap_over_v_minus_1": 1.6389964361263054e-05
+    },
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29c.energy",
+    "desc": "relative energy drift",
+    "value": 0.0002880054608870386,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29d.dispersion",
+    "desc": "max |omega - 2 sin(k/2)| / (2 sin(k/2)) over photon modes",
+    "value": 1.5281770641008786e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29d.gap",
+    "desc": "photon gap mu from mean(omega^2 - 4 sin^2(k/2)); pass mu <= max and |mu^2| <= max; falsified if mu > falsify",
+    "value": {
+     "mu": 0.0021869545150390132,
+     "mu2": 4.782770050849525e-06
+    },
+    "threshold": {
+     "mu_max": 0.005,
+     "mu2_abs_max": 2.5e-05,
+     "falsify": 0.02
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R29d.speed",
+    "desc": "|omega/k - 1| at the lowest k",
+    "value": 0.00038904731602085185,
+    "threshold": 0.002,
+    "status": "PASS"
+   },
+   {
+    "id": "R29d.W",
+    "desc": "massive partner: max rel. deviation from sqrt(m_W^2 + 4 sin^2(k/2)); W gap / v - 1",
+    "value": {
+     "max_rel_dev": 1.9412649314394725e-05,
+     "gap_over_v_minus_1": 3.889387114153209e-06
+    },
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29d.energy",
+    "desc": "relative energy drift",
+    "value": 7.21801792286744e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29e.dispersion",
+    "desc": "max |omega - 2 sin(k/2)| / (2 sin(k/2)) over photon modes",
+    "value": 6.106847028630247e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29e.gap",
+    "desc": "photon gap mu from mean(omega^2 - 4 sin^2(k/2)); pass mu <= max and |mu^2| <= max; falsified if mu > falsify",
+    "value": {
+     "mu": 0.004377346239463189,
+     "mu2": 1.9161160100142523e-05
+    },
+    "threshold": {
+     "mu_max": 0.005,
+     "mu2_abs_max": 2.5e-05,
+     "falsify": 0.02
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R29e.speed",
+    "desc": "|omega/k - 1| at the lowest k",
+    "value": 0.0003882436002156098,
+    "threshold": 0.002,
+    "status": "PASS"
+   },
+   {
+    "id": "R29e.W",
+    "desc": "massive partner: max rel. deviation from sqrt(m_W^2 + 4 sin^2(k/2)); W gap / v - 1",
+    "value": {
+     "max_rel_dev": 7.041651337902549e-05,
+     "gap_over_v_minus_1": 8.852423299510193e-06
+    },
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29e.energy",
+    "desc": "relative energy drift",
+    "value": 0.00028194276594432286,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29f.dispersion",
+    "desc": "max |omega - 2 sin(k/2)| / (2 sin(k/2)) over photon modes",
+    "value": 4.442105595025214e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29f.gap",
+    "desc": "photon gap mu from mean(omega^2 - 4 sin^2(k/2)); pass mu <= max and |mu^2| <= max; falsified if mu > falsify",
+    "value": {
+     "mu": 0.001152380224495689,
+     "mu2": 1.3279801818087342e-06
+    },
+    "threshold": {
+     "mu_max": 0.005,
+     "mu2_abs_max": 2.5e-05,
+     "falsify": 0.02
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R29f.speed",
+    "desc": "|omega/k - 1| at the lowest k",
+    "value": 5.597918759470133e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29f.W",
+    "desc": "massive partner: max rel. deviation from sqrt(m_W^2 + 4 sin^2(k/2)); W gap / v - 1",
+    "value": {
+     "max_rel_dev": 3.2454488349230545e-05,
+     "gap_over_v_minus_1": 1.637934921405737e-05
+    },
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29f.energy",
+    "desc": "relative energy drift",
+    "value": 0.00011884142066527325,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R29b.invariance",
+    "desc": "max |omega - omega(R29a)| over photon modes (other polarisation / direction)",
+    "value": 1.5530246533224101e-10,
+    "threshold": 1e-06,
+    "status": "PASS"
+   },
+   {
+    "id": "R29c.invariance",
+    "desc": "max |omega - omega(R29a)| over photon modes (other polarisation / direction)",
+    "value": 1.810407379565504e-10,
+    "threshold": 1e-06,
+    "status": "PASS"
+   },
+   {
+    "id": "dt_halving",
+    "desc": "highest photon mode residual ratio and energy-drift ratio for dt -> dt/2 (expected 4)",
+    "value": {
+     "residual_ratio": 3.995333426588652,
+     "drift_ratio": 3.9900906864792938
+    },
+    "threshold": 2.5,
+    "status": "PASS"
+   }
+  ],
+  "01": [
+   {
+    "id": "R04a.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 4.440892098500626e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 6.661338147750939e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.cube_lock_mismatch",
+    "desc": "cubes where the projected U(1) monopole number differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.relax.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 3.3306690738754696e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.relax.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 2.220446049250313e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 6.051888768895858e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 2.220446049250313e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.cube_lock_mismatch",
+    "desc": "cubes where the projected U(1) monopole number differs from the winding of n",
+    "value": 2,
+    "threshold": 0,
+    "status": "FAIL"
+   },
+   {
+    "id": "R04b.relax.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 3.3306690738754696e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.relax.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 2.220446049250313e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 4.240739575284689e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 4.440892098500626e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.cube_lock_mismatch",
+    "desc": "cubes where the projected U(1) monopole number differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.relax.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 4.440892098500626e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.relax.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 2.220446049250313e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 8.881784197001252e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 4.440892098500626e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n",
+    "value": 2,
+    "threshold": 0,
+    "status": "FAIL"
+   },
+   {
+    "id": "R04d.cube_lock_mismatch",
+    "desc": "cubes where the projected U(1) monopole number differs from the winding of n",
+    "value": 2,
+    "threshold": 0,
+    "status": "FAIL"
+   },
+   {
+    "id": "R04d.relax.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 2.220446049250313e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.relax.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 2.220446049250313e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04ctrl.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 1.4135798584282297e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04ctrl.Q",
+    "desc": "max |Q - 0.0| over all probes",
+    "value": 1.1755899806521692e-18,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R01hot.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 4.240739575284689e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R01hot.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 4.440892098500626e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R01hot.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n [reported only]",
+    "value": 2,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R01hot.cube_lock_mismatch",
+    "desc": "cubes where the projected U(1) monopole number differs from the winding of n [reported only]",
+    "value": 2,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R20b1.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 2.220446049250313e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R20b1.Q",
+    "desc": "max |Q - 0.0| over all probes",
+    "value": 3.024392486493794e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R20b2.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 2.220446049250313e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R20b2.Q",
+    "desc": "max |Q - 0.0| over all probes",
+    "value": 2.0060059362395062e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R08a.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 5.035878245650569e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R08a.Q",
+    "desc": "max |Q - 0.0| over all probes",
+    "value": 5.773442687204189e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R08a.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 4.440892098500626e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.Q",
+    "desc": "max |Q - 0.0| over all probes",
+    "value": 4.2333477092462924e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "B1.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 1.0601848938211723e-15,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "B1.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 6.661338147750939e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "B1.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "B1.cube_lock_mismatch",
+    "desc": "cubes where the projected U(1) monopole number differs from the winding of n",
+    "value": 2,
+    "threshold": 0,
+    "status": "FAIL"
+   },
+   {
+    "id": "B2h.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 1.2015428796639952e-15,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 5.551115123125783e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.cube_lock_mismatch",
+    "desc": "cubes where the projected U(1) monopole number differs from the winding of n",
+    "value": 2,
+    "threshold": 0,
+    "status": "FAIL"
+   },
+   {
+    "id": "B2h2.integer",
+    "desc": "max deviation of every cube charge from an integer (winding and seed charge)",
+    "value": 6.661338147750939e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.Q",
+    "desc": "max |Q - 1.0| over all probes",
+    "value": 6.661338147750939e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.seed_vs_winding_mismatch",
+    "desc": "cubes where the seed charge (Lean construction) differs from the winding of n",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.cube_lock_mismatch",
+    "desc": "cubes where the projected U(1) monopole number differs from the winding of n",
+    "value": 2,
+    "threshold": 0,
+    "status": "FAIL"
+   }
+  ],
+  "04": [
+   {
+    "id": "R04a.single",
+    "desc": "fraction of probes with exactly one charged cube (+1) and none of the other sign",
+    "value": 1.0,
+    "threshold": 0.9,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.Ec",
+    "desc": "core energy around the tracked centre / relaxed value, t >= t_settle, away from the wall [min, max]",
+    "value": {
+     "min": 0.9550408858014209,
+     "max": 1.0814461362967904,
+     "near_wall_fraction": 0.0
+    },
+    "threshold": [
+     0.8,
+     1.5
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.rhalf",
+    "desc": "half-energy radius around the tracked centre / relaxed value [min, max]",
+    "value": {
+     "min": 0.9602207789465683,
+     "max": 1.163837710872759
+    },
+    "threshold": [
+     0.7,
+     1.5
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.continuity",
+    "desc": "max |centre jump| / time between probes (a particle moves at most at c)",
+    "value": 0.10592559888903157,
+    "threshold": 1.0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.energy",
+    "desc": "max |H(t) - H(0)| / continuum mass",
+    "value": 0.0001546500230029098,
+    "threshold": 0.01,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.gauss",
+    "desc": "max Gauss-law residual (interior)",
+    "value": 8.786374405822528e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.mass",
+    "desc": "relaxed lattice energy within R = 14.0 / continuum value",
+    "value": 0.9938060665644763,
+    "threshold": [
+     0.98,
+     1.01
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.drift",
+    "desc": "fitted drift velocity and RMS residual of the tracked centre [reported only, no threshold]",
+    "value": {
+     "velocity": [
+      -0.008154646074646074,
+      -0.013116100386100388,
+      -0.0012225482625482617
+     ],
+     "speed": 0.015492739144362534,
+     "rms_residual": 0.10735017276361548
+    },
+    "threshold": "reported",
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.single",
+    "desc": "fraction of probes with exactly one charged cube (+1) and none of the other sign",
+    "value": 1.0,
+    "threshold": 0.9,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.Ec",
+    "desc": "core energy around the tracked centre / relaxed value, t >= t_settle, away from the wall [min, max]",
+    "value": {
+     "min": 0.9586430637611931,
+     "max": 1.0789262453871864,
+     "near_wall_fraction": 0.0
+    },
+    "threshold": [
+     0.8,
+     1.5
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.rhalf",
+    "desc": "half-energy radius around the tracked centre / relaxed value [min, max]",
+    "value": {
+     "min": 0.9690350478195474,
+     "max": 1.163909111030589
+    },
+    "threshold": [
+     0.7,
+     1.5
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.continuity",
+    "desc": "max |centre jump| / time between probes (a particle moves at most at c)",
+    "value": 0.13161381006566142,
+    "threshold": 1.0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.energy",
+    "desc": "max |H(t) - H(0)| / continuum mass",
+    "value": 0.00018165368329930013,
+    "threshold": 0.01,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.gauss",
+    "desc": "max Gauss-law residual (interior)",
+    "value": 8.552186736565659e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.mass",
+    "desc": "relaxed lattice energy within R = 14.0 / continuum value",
+    "value": 0.993805047557679,
+    "threshold": [
+     0.98,
+     1.01
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.drift",
+    "desc": "fitted drift velocity and RMS residual of the tracked centre [reported only, no threshold]",
+    "value": {
+     "velocity": [
+      -0.0013937516087516085,
+      0.009562638352638358,
+      0.004275733590733593
+     ],
+     "speed": 0.010567331429891623,
+     "rms_residual": 0.08550216998207164
+    },
+    "threshold": "reported",
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.single",
+    "desc": "fraction of probes with exactly one charged cube (+1) and none of the other sign",
+    "value": 1.0,
+    "threshold": 0.9,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.Ec",
+    "desc": "core energy around the tracked centre / relaxed value, t >= t_settle, away from the wall [min, max]",
+    "value": {
+     "min": 0.9505601184174268,
+     "max": 1.1159677549066815,
+     "near_wall_fraction": 0.0
+    },
+    "threshold": [
+     0.8,
+     1.5
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.rhalf",
+    "desc": "half-energy radius around the tracked centre / relaxed value [min, max]",
+    "value": {
+     "min": 0.9140523742667538,
+     "max": 1.1472934796158873
+    },
+    "threshold": [
+     0.7,
+     1.5
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.continuity",
+    "desc": "max |centre jump| / time between probes (a particle moves at most at c)",
+    "value": 0.32672773451300396,
+    "threshold": 1.0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.energy",
+    "desc": "max |H(t) - H(0)| / continuum mass",
+    "value": 0.00030036851661576196,
+    "threshold": 0.01,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.gauss",
+    "desc": "max Gauss-law residual (interior)",
+    "value": 8.27463098040937e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.mass",
+    "desc": "relaxed lattice energy within R = 10.0 / continuum value",
+    "value": 0.9928262966652835,
+    "threshold": [
+     0.98,
+     1.01
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04c.drift",
+    "desc": "fitted drift velocity and RMS residual of the tracked centre [reported only, no threshold]",
+    "value": {
+     "velocity": [
+      0.009048841698841703,
+      0.009613101673101676,
+      0.005573622908622911
+     ],
+     "speed": 0.01433033608104195,
+     "rms_residual": 0.20119168608891697
+    },
+    "threshold": "reported",
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.single",
+    "desc": "fraction of probes with exactly one charged cube (+1) and none of the other sign",
+    "value": 1.0,
+    "threshold": 0.9,
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.Ec",
+    "desc": "core energy around the tracked centre / relaxed value, t >= t_settle, away from the wall [min, max]",
+    "value": {
+     "min": 0.9165680195788062,
+     "max": 1.1191690875705347,
+     "near_wall_fraction": 0.0
+    },
+    "threshold": [
+     0.8,
+     1.5
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.rhalf",
+    "desc": "half-energy radius around the tracked centre / relaxed value [min, max]",
+    "value": {
+     "min": 0.8812136416301467,
+     "max": 1.2357035168639605
+    },
+    "threshold": [
+     0.7,
+     1.5
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.continuity",
+    "desc": "max |centre jump| / time between probes (a particle moves at most at c)",
+    "value": 0.2092895225576296,
+    "threshold": 1.0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.energy",
+    "desc": "max |H(t) - H(0)| / continuum mass",
+    "value": 0.00014643296311540237,
+    "threshold": 0.01,
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.gauss",
+    "desc": "max Gauss-law residual (interior)",
+    "value": 7.621941272573096e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.mass",
+    "desc": "relaxed lattice energy within R = 18.0 / continuum value",
+    "value": 0.9964480509447379,
+    "threshold": [
+     0.98,
+     1.01
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04d.drift",
+    "desc": "fitted drift velocity and RMS residual of the tracked centre [reported only, no threshold]",
+    "value": {
+     "velocity": [
+      -0.00595897914721444,
+      -0.010370505239132697,
+      0.007157028737420895
+     ],
+     "speed": 0.01393843146627639,
+     "rms_residual": 0.24694638084475934
+    },
+    "threshold": "reported",
+    "status": "PASS"
+   },
+   {
+    "id": "refinement",
+    "desc": "|1 - lattice/continuum| at v = 0.3 (finer, in units of 1/m_W) smaller than at v = 0.4",
+    "value": {
+     "v0.3": 0.003551949055262127,
+     "v0.4": 0.006520863070853718
+    },
+    "threshold": "dev(0.3) < dev(0.4)",
+    "status": "PASS"
+   },
+   {
+    "id": "ctrl.free",
+    "desc": "non-topological lump, free evolution: mean over t in [T/2, T] of E(r < 2.4/m_W) / E(0)",
+    "value": 0.7508432766893254,
+    "threshold": 0.8,
+    "status": "PASS"
+   },
+   {
+    "id": "ctrl.charge",
+    "desc": "charged cubes ever present in the control (free evolution)",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "ctrl.damped",
+    "desc": "non-topological lump under damping: E(final)/E(initial)",
+    "value": 2.5332973199348996e-07,
+    "threshold": 0.001,
+    "status": "PASS"
+   }
+  ],
+  "20": [
+   {
+    "id": "R04a.a.flux",
+    "desc": "max |flux/2pi - 1| over all closed cubic surfaces around the relaxed core",
+    "value": 1.5543122344752192e-15,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.a.flux_free",
+    "desc": "max |flux/2pi - 1| through the outer surface during free evolution",
+    "value": 4.6629367034256575e-15,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.a.lock",
+    "desc": "cubes where projected U(1) monopole number != winding (relaxed)",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.a.isotropy",
+    "desc": "max |face flux fraction - 1/6| for surfaces of half-size >= 4",
+    "value": 0.00016402050375521893,
+    "threshold": 0.01,
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.a.Br2",
+    "desc": "B r^2 on the 6 half-axes for r in [4.00, 12.00] (expected 0.5) [min, max]",
+    "value": {
+     "min": 0.4998336922675908,
+     "max": 0.5044104636938016,
+     "n": 48
+    },
+    "threshold": [
+     0.485,
+     0.515
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04a.a.exponent",
+    "desc": "power-law exponent of the direction-averaged B(r)",
+    "value": -1.9968403774886723,
+    "threshold": [
+     -2.05,
+     -1.95
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.a.flux",
+    "desc": "max |flux/2pi - 1| over all closed cubic surfaces around the relaxed core",
+    "value": 1.1102230246251565e-15,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.a.flux_free",
+    "desc": "max |flux/2pi - 1| through the outer surface during free evolution",
+    "value": 3.552713678800501e-15,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.a.lock",
+    "desc": "cubes where projected U(1) monopole number != winding (relaxed)",
+    "value": 0,
+    "threshold": 0,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.a.isotropy",
+    "desc": "max |face flux fraction - 1/6| for surfaces of half-size >= 4",
+    "value": 0.0003976270718787367,
+    "threshold": 0.01,
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.a.Br2",
+    "desc": "B r^2 on the 6 half-axes for r in [4.00, 12.00] (expected 0.5) [min, max]",
+    "value": {
+     "min": 0.49898384680078145,
+     "max": 0.5047916930830704,
+     "n": 48
+    },
+    "threshold": [
+     0.485,
+     0.515
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R04b.a.exponent",
+    "desc": "power-law exponent of the direction-averaged B(r)",
+    "value": -1.9969188294010425,
+    "threshold": [
+     -2.05,
+     -1.95
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "R20b1.b.sources",
+    "desc": "exactly one +1 and one -1 cube at every probe, cube lock exact",
+    "value": {
+     "held": true,
+     "cube_lock_mismatch": 0
+    },
+    "threshold": "held, 0",
+    "status": "PASS"
+   },
+   {
+    "id": "R20b1.b.plane_flux",
+    "desc": "fluxes through all lattice planes (closed 2-tori): max dev from 2 pi Z and max change from t = 0",
+    "value": {
+     "dev": 1.4842588513496412e-15,
+     "change": 2.4424906541753444e-15
+    },
+    "threshold": {
+     "dev": 1e-09,
+     "change": 1e-09
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R20b1.b.converged",
+    "desc": "relative field change over the last fifth of the relaxation",
+    "value": 1.3671121059472423e-07,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R20b1.b.coulomb",
+    "desc": "rel. L2 error vs lattice Coulomb field with all torus images + quantized harmonic mode (faces >= 1.6/m_W from cores)",
+    "value": 0.03711139671967945,
+    "threshold": {
+     "pass": 0.06,
+     "falsify": 0.12
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R20b1.b.advantage",
+    "desc": "error without images, and with images but no harmonic mode, divided by the full-model error (min)",
+    "value": {
+     "no_images": 0.38611971927070493,
+     "images_no_harmonic": 0.5122902417401701,
+     "factor": 10.404343500926581
+    },
+    "threshold": 5.0,
+    "status": "PASS"
+   },
+   {
+    "id": "R20b1.b.far",
+    "desc": "rel. L2 error for faces >= 9 from both cores",
+    "value": 0.018306877088853528,
+    "threshold": 0.03,
+    "status": "PASS"
+   },
+   {
+    "id": "R20b2.b.sources",
+    "desc": "exactly one +1 and one -1 cube at every probe, cube lock exact",
+    "value": {
+     "held": true,
+     "cube_lock_mismatch": 0
+    },
+    "threshold": "held, 0",
+    "status": "PASS"
+   },
+   {
+    "id": "R20b2.b.plane_flux",
+    "desc": "fluxes through all lattice planes (closed 2-tori): max dev from 2 pi Z and max change from t = 0",
+    "value": {
+     "dev": 2.55351295663786e-15,
+     "change": 2.756480723935048e-15
+    },
+    "threshold": {
+     "dev": 1e-09,
+     "change": 1e-09
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R20b2.b.converged",
+    "desc": "relative field change over the last fifth of the relaxation",
+    "value": 0.00015600450356920468,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R20b2.b.coulomb",
+    "desc": "rel. L2 error vs lattice Coulomb field with all torus images + quantized harmonic mode (faces >= 1.6/m_W from cores)",
+    "value": 0.020316045088875138,
+    "threshold": {
+     "pass": 0.06,
+     "falsify": 0.12
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R20b2.b.advantage",
+    "desc": "error without images, and with images but no harmonic mode, divided by the full-model error (min)",
+    "value": {
+     "no_images": 0.33119896748477623,
+     "images_no_harmonic": 0.44356411618999547,
+     "factor": 16.302334732764372
+    },
+    "threshold": 5.0,
+    "status": "PASS"
+   },
+   {
+    "id": "R20b2.b.far",
+    "desc": "rel. L2 error for faces >= 9 from both cores",
+    "value": 0.0054992901545630754,
+    "threshold": 0.03,
+    "status": "PASS"
+   },
+   {
+    "id": "b.trend",
+    "desc": "full-model error decreases from D = 14 (N = 28) to D = 18 (N = 36), or both <= 0.03",
+    "value": {
+     "R20b1": 0.03711139671967945,
+     "R20b2": 0.020316045088875138
+    },
+    "threshold": "decrease",
+    "status": "PASS"
+   }
+  ],
+  "08": [
+   {
+    "id": "R08a.charge",
+    "desc": "n_plus = n_minus at every probe (charge balance +1 - 1 -> 0)",
+    "value": true,
+    "threshold": true,
+    "status": "PASS"
+   },
+   {
+    "id": "R08a.gauss",
+    "desc": "max Gauss-law residual",
+    "value": 3.0029012046059456e-15,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "R08a.energy",
+    "desc": "max |H(t) - H(0)| / H(0)",
+    "value": 4.478886772306837e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R08a.annihilation",
+    "desc": "time after which no charged cube remains",
+    "value": 30.0,
+    "threshold": 120.0,
+    "status": "PASS"
+   },
+   {
+    "id": "R08a.no_remnant",
+    "desc": "after annihilation + 20: max energy density / initial core value, and min |Phi|/v",
+    "value": {
+     "emax_ratio": 0.22092437615319957,
+     "min_absPhi_over_v": 0.7107637284125667
+    },
+    "threshold": {
+     "emax_ratio_max": 0.15,
+     "min_absPhi_over_v_min": 0.5
+    },
+    "status": "FAIL"
+   },
+   {
+    "id": "R08a.radiation",
+    "desc": "fraction of the energy outside r = 8 of the collision point at the end",
+    "value": 0.9391190421483354,
+    "threshold": 0.85,
+    "status": "PASS"
+   },
+   {
+    "id": "R08a.norm",
+    "desc": "norm balance: not applicable (no conserved norm for a classical Higgs/gauge field) [declared]",
+    "value": null,
+    "threshold": "n/a",
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.charge",
+    "desc": "n_plus = n_minus at every probe (charge balance +1 - 1 -> 0)",
+    "value": true,
+    "threshold": true,
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.gauss",
+    "desc": "max Gauss-law residual",
+    "value": 3.5333809988123688e-15,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.energy",
+    "desc": "max |H(t) - H(0)| / H(0)",
+    "value": 7.844694494329569e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.annihilation",
+    "desc": "time after which no charged cube remains",
+    "value": 30.0,
+    "threshold": 120.0,
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.no_remnant",
+    "desc": "after annihilation + 20: max energy density / initial core value, and min |Phi|/v",
+    "value": {
+     "emax_ratio": 0.06950975285119827,
+     "min_absPhi_over_v": 0.840795646882564
+    },
+    "threshold": {
+     "emax_ratio_max": 0.15,
+     "min_absPhi_over_v_min": 0.5
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.radiation",
+    "desc": "fraction of the energy outside r = 8 of the collision point at the end",
+    "value": 0.9853914371344017,
+    "threshold": 0.85,
+    "status": "PASS"
+   },
+   {
+    "id": "R08b.norm",
+    "desc": "norm balance: not applicable (no conserved norm for a classical Higgs/gauge field) [declared]",
+    "value": null,
+    "threshold": "n/a",
+    "status": "PASS"
+   }
+  ],
+  "B": [
+   {
+    "id": "B1.gauss",
+    "desc": "Gauss residual after the projection and during the evolution",
+    "value": 6.713379852030243e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "B1.K",
+    "desc": "kinetic energy of the push / covariant-translation value from the static state",
+    "value": 0.9882496448679824,
+    "threshold": [
+     0.95,
+     1.05
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "B1.laue",
+    "desc": "virial (Laue) check: K_cov / (v^2 E_static / 2), -> 1 in infinite volume",
+    "value": 0.9880281675233455,
+    "threshold": [
+     0.9,
+     1.05
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "B1.v0",
+    "desc": "initial core velocity (linear fit over the first third), expected v(1 - v^2/2) = 0.196",
+    "value": 0.19568701298701302,
+    "threshold": [
+     0.18,
+     0.205
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "B1.transverse",
+    "desc": "max transverse drift of the centre (cells)",
+    "value": 0.0126,
+    "threshold": 0.2,
+    "status": "PASS"
+   },
+   {
+    "id": "B1.integrity",
+    "desc": "one +1 cube at every probe; E_c and r_half around the moving centre / static values [min, max]",
+    "value": {
+     "single": true,
+     "Ec": [
+      1.0126436025851566,
+      1.024542983487643
+     ],
+     "rhalf": [
+      0.9934141503485497,
+      1.0118683233578105
+     ],
+     "near_wall": false
+    },
+    "threshold": {
+     "Ec": [
+      0.9,
+      1.1
+     ],
+     "rhalf": [
+      0.9,
+      1.1
+     ]
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "B1.energy",
+    "desc": "max |H(t) - H(0)| / static energy",
+    "value": 1.1034816169615112e-08,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "B1.PN",
+    "desc": "Peierls-Nabarro: position modulation with the lattice period (cubic detrend) vs control periods; barrier (or upper bound if not detected) = 4 pi E v0^2 A, divided by E",
+    "value": {
+     "amplitude_cells": 0.02437176509963256,
+     "noise_amplitude": 0.003176941279538608,
+     "detected": true,
+     "barrier_or_bound_over_E": 0.011727916248152094,
+     "a_lattice": 0.0015796357879133763,
+     "a_phys": 0.003949089469783441,
+     "rms_resid": 0.022552820635446752
+    },
+    "threshold": {
+     "barrier_over_E": 0.02
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.gauss",
+    "desc": "Gauss residual after the projection and during the evolution",
+    "value": 4.903101037158353e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.K",
+    "desc": "kinetic energy of the push / covariant-translation value from the static state",
+    "value": 0.9881973129088099,
+    "threshold": [
+     0.95,
+     1.05
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.v0",
+    "desc": "initial core velocity (linear fit over the first third), expected v(1 - v^2/2) = 0.196",
+    "value": 0.19310681318681316,
+    "threshold": [
+     0.18,
+     0.205
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.transverse",
+    "desc": "max transverse drift of the centre (cells)",
+    "value": 0.012899999999999995,
+    "threshold": 0.2,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.integrity",
+    "desc": "one +1 cube at every probe; E_c and r_half around the moving centre / static values [min, max]",
+    "value": {
+     "single": true,
+     "Ec": [
+      1.0073138792575367,
+      1.023658676507974
+     ],
+     "rhalf": [
+      0.986575544216098,
+      1.0087698685865076
+     ],
+     "near_wall": false
+    },
+    "threshold": {
+     "Ec": [
+      0.9,
+      1.1
+     ],
+     "rhalf": [
+      0.9,
+      1.1
+     ]
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.energy",
+    "desc": "max |H(t) - H(0)| / static energy",
+    "value": 6.391303956718871e-08,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h.PN",
+    "desc": "Peierls-Nabarro: position modulation with the lattice period (cubic detrend) vs control periods; barrier (or upper bound if not detected) = 4 pi E v0^2 A, divided by E",
+    "value": {
+     "amplitude_cells": 0.018024907185440187,
+     "noise_amplitude": 0.00500463818703719,
+     "detected": true,
+     "barrier_or_bound_over_E": 0.008446525445986947,
+     "a_lattice": 0.004111164317069496,
+     "a_phys": 0.01027791079267374,
+     "rms_resid": 0.020345062659415356
+    },
+    "threshold": {
+     "barrier_over_E": 0.02
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.gauss",
+    "desc": "Gauss residual after the projection and during the evolution",
+    "value": 3.5561831257524545e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.K",
+    "desc": "kinetic energy of the push / covariant-translation value from the static state",
+    "value": 0.9972510414218893,
+    "threshold": [
+     0.95,
+     1.05
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.v0",
+    "desc": "initial core velocity (linear fit over the first third), expected v(1 - v^2/2) = 0.196",
+    "value": 0.1947580219780219,
+    "threshold": [
+     0.18,
+     0.205
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.transverse",
+    "desc": "max transverse drift of the centre (cells)",
+    "value": 0.0174,
+    "threshold": 0.2,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.integrity",
+    "desc": "one +1 cube at every probe; E_c and r_half around the moving centre / static values [min, max]",
+    "value": {
+     "single": true,
+     "Ec": [
+      1.0089912545142716,
+      1.0237259185126102
+     ],
+     "rhalf": [
+      0.989934687837336,
+      1.0050053420948004
+     ],
+     "near_wall": false
+    },
+    "threshold": {
+     "Ec": [
+      0.9,
+      1.1
+     ],
+     "rhalf": [
+      0.9,
+      1.1
+     ]
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.energy",
+    "desc": "max |H(t) - H(0)| / static energy",
+    "value": 2.7311010533216136e-08,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "B2h2.PN",
+    "desc": "Peierls-Nabarro: position modulation with the lattice period (cubic detrend) vs control periods; barrier (or upper bound if not detected) = 4 pi E v0^2 A, divided by E",
+    "value": {
+     "amplitude_cells": 0.018113147851760093,
+     "noise_amplitude": 0.0024318022145041088,
+     "detected": true,
+     "barrier_or_bound_over_E": 0.008633651342057382,
+     "a_lattice": 0.0012349878679093589,
+     "a_phys": 0.006174939339546794,
+     "rms_resid": 0.01828430913669429
+    },
+    "threshold": {
+     "barrier_over_E": 0.02
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "refinement",
+    "desc": "h -> h/2 at fixed physical box and time: |dv0|, |d a_phys| (units m_W), |d mean E_c ratio|",
+    "value": {
+     "h": {
+      "v0": 0.19310681318681316,
+      "a_phys": 0.01027791079267374,
+      "Ec_mean": 1.0162043794228102,
+      "pn_over_E": 0.008446525445986947
+     },
+     "h/2": {
+      "v0": 0.1947580219780219,
+      "a_phys": 0.006174939339546794,
+      "Ec_mean": 1.017985043383916,
+      "pn_over_E": 0.008633651342057382
+     }
+    },
+    "threshold": {
+     "v0": 0.01,
+     "a_phys": 0.002,
+     "Ec": 0.02
+    },
+    "status": "FAIL"
+   }
+  ]
+ },
+ "thresholds_file_sha256_note": "see FREEZE.sha256"
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: Cite the software version you used. Apache-2.0 covers original code and build
+  configuration. CC BY 4.0 covers original documentation and data. Dependencies retain
+  their own licenses.
+type: software
+title: 'Torus Physics: SEED v4.0 — Lean 4 proofs and numerical records'
+version: 4.0.0
+authors:
+- family-names: Fiedorowicz
+  given-names: Szymon
+license: Apache-2.0
+abstract: Software version 4.0.0 contains the frozen SEED v4.0 Lean 4 project and a
+  checker for the public copy. For the step Q(π/n) with a positive integer n, one example
+  proves that a readout returns after n steps while the initial pair (1, 0) first returns
+  after 2n. The project has 141 local Lean modules. Of 100 core imports, the L7 certificate
+  covers 99 in L0–L7 and L8 is a separate compatibility adapter. The catalogue contains
+  4,593 public results (4,573 theorems and 20 lemmas) and 3,609 cards. The formal checks
+  permit no local axioms or sorryAx. Two registered goals remain open, NonlinearCoupledContinuumGate
+  1 and Nonempty LocalizationCandidate. Standing.literal_gate uses a weaker definition
+  (physicalBindingProved = false). Deriving all physics from one rule remains an open
+  research aim. Six numerical protocols (1B–6B) account for 30 files. The archive retains
+  the historical 1B FAIL (10 inconsistent probes out of 306, zero permitted) and the
+  INCONCLUSIVE physical result of 6B Part II despite a technical PASS. The records document
+  the reported simulations. They do not include every raw run or simulation input. The
+  distribution verifies 169 of 182 original digests directly. Ten descriptions have
+  privacy edits and three working files are omitted. The original freeze list and a
+  copy map identify the differences. All six result JSON files are unchanged.
+keywords:
+- Lean 4
+- formal verification
+- mathematical physics
+- reproducible research
+- numerical protocols

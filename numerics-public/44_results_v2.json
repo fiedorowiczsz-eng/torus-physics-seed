@@ -1,0 +1,832 @@
+{
+ "summary": {
+  "01": "PASS",
+  "08": "PASS",
+  "M": "PASS"
+ },
+ "criteria": {
+  "01": [
+   {
+    "id": "V01a.integer",
+    "desc": "max deviation of every cube charge from an integer, all three definitions (interior and full torus)",
+    "value": 1.9984014443252818e-14,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "V01a.Q",
+    "desc": "max |Q - 1.0| over probes for winding, seed (Lean) and DeGrand-Toussaint charge",
+    "value": 4.884981308350689e-15,
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V01a.torus_sum",
+    "desc": "addendum A: sum of cube charges over the whole periodic lattice = 0 for all three definitions (Lean sum_latticeMonopoleCharge_eq_zero); the compensating charge sits outside the interior (frozen seam)",
+    "value": {
+     "max_abs_torus_sum": 7.078219723199863e-15,
+     "compensating_charge_outside_interior": [
+      -1.0
+     ]
+    },
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V01a.localization",
+    "desc": "localization rule v2 (equal sets, or one cube per sign with face-adjacent positions)",
+    "value": {
+     "counts": {
+      "equal": 41,
+      "adjacent": 0,
+      "annihilating": 0,
+      "violation": 0
+     },
+     "violation_times": []
+    },
+    "threshold": "violations = 0",
+    "status": "PASS"
+   },
+   {
+    "id": "V01b.integer",
+    "desc": "max deviation of every cube charge from an integer, all three definitions (interior and full torus)",
+    "value": 1.9984014443252818e-14,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "V01b.Q",
+    "desc": "max |Q - 1.0| over probes for winding, seed (Lean) and DeGrand-Toussaint charge",
+    "value": 7.105427357601002e-15,
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V01b.torus_sum",
+    "desc": "addendum A: sum of cube charges over the whole periodic lattice = 0 for all three definitions (Lean sum_latticeMonopoleCharge_eq_zero); the compensating charge sits outside the interior (frozen seam)",
+    "value": {
+     "max_abs_torus_sum": 6.779866702477188e-15,
+     "compensating_charge_outside_interior": [
+      -1.0
+     ]
+    },
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V01b.localization",
+    "desc": "localization rule v2 (equal sets, or one cube per sign with face-adjacent positions)",
+    "value": {
+     "counts": {
+      "equal": 40,
+      "adjacent": 1,
+      "annihilating": 0,
+      "violation": 0
+     },
+     "violation_times": []
+    },
+    "threshold": "violations = 0",
+    "status": "PASS"
+   },
+   {
+    "id": "V01hot.integer",
+    "desc": "max deviation of every cube charge from an integer, all three definitions (interior and full torus)",
+    "value": 1.9984014443252818e-14,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "V01hot.Q",
+    "desc": "max |Q - 1.0| over probes for winding, seed (Lean) and DeGrand-Toussaint charge",
+    "value": 4.773959005888173e-15,
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V01hot.torus_sum",
+    "desc": "addendum A: sum of cube charges over the whole periodic lattice = 0 for all three definitions (Lean sum_latticeMonopoleCharge_eq_zero); the compensating charge sits outside the interior (frozen seam)",
+    "value": {
+     "max_abs_torus_sum": 5.447286268029087e-15,
+     "compensating_charge_outside_interior": [
+      -1.0
+     ]
+    },
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V01hot.localization",
+    "desc": "localization rule v2 (equal sets, or one cube per sign with face-adjacent positions) [reported only]",
+    "value": {
+     "counts": {
+      "equal": 39,
+      "adjacent": 2,
+      "annihilating": 0,
+      "violation": 0
+     },
+     "violation_times": []
+    },
+    "threshold": "violations = 0",
+    "status": "PASS"
+   },
+   {
+    "id": "M1.integer",
+    "desc": "max deviation of every cube charge from an integer, all three definitions (interior and full torus)",
+    "value": 1.2212453270876722e-14,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "M1.Q",
+    "desc": "max |Q - 1.0| over probes for winding, seed (Lean) and DeGrand-Toussaint charge",
+    "value": 3.774758283725532e-15,
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "M1.torus_sum",
+    "desc": "addendum A: sum of cube charges over the whole periodic lattice = 0 for all three definitions (Lean sum_latticeMonopoleCharge_eq_zero); the compensating charge sits outside the interior (frozen seam)",
+    "value": {
+     "max_abs_torus_sum": 3.317221659123856e-15,
+     "compensating_charge_outside_interior": [
+      -1.0
+     ]
+    },
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "M1.localization",
+    "desc": "localization rule v2 (equal sets, or one cube per sign with face-adjacent positions)",
+    "value": {
+     "counts": {
+      "equal": 41,
+      "adjacent": 0,
+      "annihilating": 0,
+      "violation": 0
+     },
+     "violation_times": []
+    },
+    "threshold": "violations = 0",
+    "status": "PASS"
+   },
+   {
+    "id": "M2.integer",
+    "desc": "max deviation of every cube charge from an integer, all three definitions (interior and full torus)",
+    "value": 6.283862319378386e-14,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "M2.Q",
+    "desc": "max |Q - 1.0| over probes for winding, seed (Lean) and DeGrand-Toussaint charge",
+    "value": 6.217248937900877e-15,
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "M2.torus_sum",
+    "desc": "addendum A: sum of cube charges over the whole periodic lattice = 0 for all three definitions (Lean sum_latticeMonopoleCharge_eq_zero); the compensating charge sits outside the interior (frozen seam)",
+    "value": {
+     "max_abs_torus_sum": 8.326672684688674e-15,
+     "compensating_charge_outside_interior": [
+      -1.0
+     ]
+    },
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "M2.localization",
+    "desc": "localization rule v2 (equal sets, or one cube per sign with face-adjacent positions)",
+    "value": {
+     "counts": {
+      "equal": 41,
+      "adjacent": 0,
+      "annihilating": 0,
+      "violation": 0
+     },
+     "violation_times": []
+    },
+    "threshold": "violations = 0",
+    "status": "PASS"
+   },
+   {
+    "id": "M3.integer",
+    "desc": "max deviation of every cube charge from an integer, all three definitions (interior and full torus)",
+    "value": 2.2648549702353193e-14,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "M3.Q",
+    "desc": "max |Q - 1.0| over probes for winding, seed (Lean) and DeGrand-Toussaint charge",
+    "value": 7.771561172376096e-15,
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "M3.torus_sum",
+    "desc": "addendum A: sum of cube charges over the whole periodic lattice = 0 for all three definitions (Lean sum_latticeMonopoleCharge_eq_zero); the compensating charge sits outside the interior (frozen seam)",
+    "value": {
+     "max_abs_torus_sum": 7.771561172376096e-15,
+     "compensating_charge_outside_interior": [
+      -1.0
+     ]
+    },
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "M3.localization",
+    "desc": "localization rule v2 (equal sets, or one cube per sign with face-adjacent positions)",
+    "value": {
+     "counts": {
+      "equal": 39,
+      "adjacent": 2,
+      "annihilating": 0,
+      "violation": 0
+     },
+     "violation_times": []
+    },
+    "threshold": "violations = 0",
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.integer",
+    "desc": "max deviation of every cube charge from an integer, all three definitions (interior and full torus)",
+    "value": 4.440892098500626e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.Q",
+    "desc": "max |Q - 0.0| over probes for winding, seed (Lean) and DeGrand-Toussaint charge",
+    "value": 2.7564807239350473e-15,
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.torus_sum",
+    "desc": "addendum A: sum of cube charges over the whole periodic lattice = 0 for all three definitions (Lean sum_latticeMonopoleCharge_eq_zero); the compensating charge sits outside the interior (frozen seam)",
+    "value": {
+     "max_abs_torus_sum": 2.7564807239350473e-15,
+     "note": "periodic box: the interior is the whole torus"
+    },
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.localization",
+    "desc": "localization rule v2 (equal sets, or one cube per sign with face-adjacent positions, or annihilation in progress)",
+    "value": {
+     "counts": {
+      "equal": 41,
+      "adjacent": 2,
+      "annihilating": 0,
+      "violation": 0
+     },
+     "violation_times": []
+    },
+    "threshold": "violations = 0",
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.integer",
+    "desc": "max deviation of every cube charge from an integer, all three definitions (interior and full torus)",
+    "value": 6.661338147750939e-16,
+    "threshold": 1e-09,
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.Q",
+    "desc": "max |Q - 0.0| over probes for winding, seed (Lean) and DeGrand-Toussaint charge",
+    "value": 3.753491811812268e-15,
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.torus_sum",
+    "desc": "addendum A: sum of cube charges over the whole periodic lattice = 0 for all three definitions (Lean sum_latticeMonopoleCharge_eq_zero); the compensating charge sits outside the interior (frozen seam)",
+    "value": {
+     "max_abs_torus_sum": 3.753491811812268e-15,
+     "note": "periodic box: the interior is the whole torus"
+    },
+    "threshold": 1e-12,
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.localization",
+    "desc": "localization rule v2 (equal sets, or one cube per sign with face-adjacent positions, or annihilation in progress)",
+    "value": {
+     "counts": {
+      "equal": 46,
+      "adjacent": 2,
+      "annihilating": 0,
+      "violation": 0
+     },
+     "violation_times": []
+    },
+    "threshold": "violations = 0",
+    "status": "PASS"
+   }
+  ],
+  "08": [
+   {
+    "id": "V08a.charge",
+    "desc": "n_plus = n_minus at every probe",
+    "value": true,
+    "threshold": true,
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.gauss",
+    "desc": "max Gauss-law residual",
+    "value": 2.2963402013242984e-15,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.energy",
+    "desc": "max |H(t) - H(0)| / H(0)",
+    "value": 9.702604680798953e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.annihilation",
+    "desc": "time after which no charged cube remains",
+    "value": 30.0,
+    "threshold": 120.0,
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.no_remnant",
+    "desc": "window [t_ann + 20, t_ann + L_min) = [50, 70) (L_min = 40, before the wave-return time): max energy density / initial core value, min |Phi|/v, and where the maximum sits",
+    "value": {
+     "emax_ratio": 0.044517917688945384,
+     "min_absPhi_over_v": 0.890275444765848,
+     "n_probes": 10,
+     "at_max": {
+      "t": 60.0,
+      "e_max_pos": [
+       19.5,
+       19.5,
+       2.5
+      ],
+      "r_from_collision_point": 27.690250992000777
+     }
+    },
+    "threshold": {
+     "emax_ratio_max": 0.15,
+     "min_absPhi_over_v_min": 0.5
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.radiation",
+    "desc": "fraction of the energy outside r = 8 of the collision point at the last probe of the window",
+    "value": 0.9771483097219813,
+    "threshold": 0.85,
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.after_window",
+    "desc": "after the window (wave return possible): max e_max ratio and its position [reported only]",
+    "value": {
+     "emax_ratio": 0.02383924781440646,
+     "t": 84.0,
+     "r_from_collision_point": 38.94547470502831
+    },
+    "threshold": "reported",
+    "status": "PASS"
+   },
+   {
+    "id": "V08a.norm",
+    "desc": "norm balance: not applicable (classical field, no conserved particle number) [declared]",
+    "value": null,
+    "threshold": "n/a",
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.charge",
+    "desc": "n_plus = n_minus at every probe",
+    "value": true,
+    "threshold": true,
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.gauss",
+    "desc": "max Gauss-law residual",
+    "value": 2.25058686964541e-15,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.energy",
+    "desc": "max |H(t) - H(0)| / H(0)",
+    "value": 7.49117004560162e-05,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.annihilation",
+    "desc": "time after which no charged cube remains",
+    "value": 32.0,
+    "threshold": 120.0,
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.no_remnant",
+    "desc": "window [t_ann + 20, t_ann + L_min) = [52, 80) (L_min = 48, before the wave-return time): max energy density / initial core value, min |Phi|/v, and where the maximum sits",
+    "value": {
+     "emax_ratio": 0.02877507960373438,
+     "min_absPhi_over_v": 0.9005541264732673,
+     "n_probes": 14,
+     "at_max": {
+      "t": 66.0,
+      "e_max_pos": [
+       23.5,
+       23.5,
+       1.5
+      ],
+      "r_from_collision_point": 33.26785235027954
+     }
+    },
+    "threshold": {
+     "emax_ratio_max": 0.15,
+     "min_absPhi_over_v_min": 0.5
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.radiation",
+    "desc": "fraction of the energy outside r = 8 of the collision point at the last probe of the window",
+    "value": 0.9856520646811309,
+    "threshold": 0.85,
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.after_window",
+    "desc": "after the window (wave return possible): max e_max ratio and its position [reported only]",
+    "value": {
+     "emax_ratio": 0.016441613074940773,
+     "t": 90.0,
+     "r_from_collision_point": 45.79028281196787
+    },
+    "threshold": "reported",
+    "status": "PASS"
+   },
+   {
+    "id": "V08b.norm",
+    "desc": "norm balance: not applicable (classical field, no conserved particle number) [declared]",
+    "value": null,
+    "threshold": "n/a",
+    "status": "PASS"
+   }
+  ],
+  "M": [
+   {
+    "id": "M1.gauss",
+    "desc": "Gauss residual after projection and during evolution",
+    "value": 5.320722161472613e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "M1.K",
+    "desc": "kinetic energy of the push / covariant-translation value",
+    "value": 0.9881973360458607,
+    "threshold": [
+     0.95,
+     1.05
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "M1.v0",
+    "desc": "initial core velocity (linear fit, first third), predicted u = P/E = v(1 - v^2/2) = 0.196",
+    "value": 0.19276835164835163,
+    "threshold": [
+     0.18,
+     0.205
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "M1.transverse",
+    "desc": "max transverse drift of the centre (cells)",
+    "value": 0.012699999999999989,
+    "threshold": 0.2,
+    "status": "PASS"
+   },
+   {
+    "id": "M1.integrity",
+    "desc": "one +1 cube at every probe; E_c and r_half around the moving centre / static values [min, max]",
+    "value": {
+     "single": true,
+     "Ec": [
+      1.00768758834158,
+      1.023787866770838
+     ],
+     "rhalf": [
+      0.9867650333776254,
+      1.0109372854361425
+     ],
+     "near_wall": false
+    },
+    "threshold": {
+     "Ec": [
+      0.9,
+      1.1
+     ],
+     "rhalf": [
+      0.9,
+      1.1
+     ]
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "M1.energy",
+    "desc": "max |H(t) - H(0)| / static energy",
+    "value": 6.387857878514467e-08,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "M1.PN",
+    "desc": "Peierls-Nabarro barrier (or upper bound) / E, as in protocol v1",
+    "value": {
+     "amplitude_cells": 0.018795362717763213,
+     "noise_amplitude": 0.005269664542357512,
+     "detected": true,
+     "barrier_or_bound_over_E": 0.008776715944513099
+    },
+    "threshold": 0.02,
+    "status": "PASS"
+   },
+   {
+    "id": "M2.gauss",
+    "desc": "Gauss residual after projection and during evolution",
+    "value": 4.559070135301546e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "M2.K",
+    "desc": "kinetic energy of the push / covariant-translation value",
+    "value": 0.9950977743678175,
+    "threshold": [
+     0.95,
+     1.05
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "M2.v0",
+    "desc": "initial core velocity (linear fit, first third), predicted u = P/E = v(1 - v^2/2) = 0.196",
+    "value": 0.19532835164835163,
+    "threshold": [
+     0.18,
+     0.205
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "M2.transverse",
+    "desc": "max transverse drift of the centre (cells)",
+    "value": 0.017699999999999994,
+    "threshold": 0.2,
+    "status": "PASS"
+   },
+   {
+    "id": "M2.integrity",
+    "desc": "one +1 cube at every probe; E_c and r_half around the moving centre / static values [min, max]",
+    "value": {
+     "single": true,
+     "Ec": [
+      1.008388947979894,
+      1.0227065238757993
+     ],
+     "rhalf": [
+      0.9884138421884846,
+      1.0042322685124596
+     ],
+     "near_wall": false
+    },
+    "threshold": {
+     "Ec": [
+      0.9,
+      1.1
+     ],
+     "rhalf": [
+      0.9,
+      1.1
+     ]
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "M2.energy",
+    "desc": "max |H(t) - H(0)| / static energy",
+    "value": 3.843258224101678e-08,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "M2.PN",
+    "desc": "Peierls-Nabarro barrier (or upper bound) / E, as in protocol v1",
+    "value": {
+     "amplitude_cells": 0.02920999862517266,
+     "noise_amplitude": 0.00562344033908058,
+     "detected": true,
+     "barrier_or_bound_over_E": 0.014004640689240993
+    },
+    "threshold": 0.02,
+    "status": "PASS"
+   },
+   {
+    "id": "M3.gauss",
+    "desc": "Gauss residual after projection and during evolution",
+    "value": 3.9578292086814987e-16,
+    "threshold": 1e-10,
+    "status": "PASS"
+   },
+   {
+    "id": "M3.K",
+    "desc": "kinetic energy of the push / covariant-translation value",
+    "value": 0.9973867471857087,
+    "threshold": [
+     0.95,
+     1.05
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "M3.v0",
+    "desc": "initial core velocity (linear fit, first third), predicted u = P/E = v(1 - v^2/2) = 0.196",
+    "value": 0.1944870329670329,
+    "threshold": [
+     0.18,
+     0.205
+    ],
+    "status": "PASS"
+   },
+   {
+    "id": "M3.transverse",
+    "desc": "max transverse drift of the centre (cells)",
+    "value": 0.01419999999999999,
+    "threshold": 0.2,
+    "status": "PASS"
+   },
+   {
+    "id": "M3.integrity",
+    "desc": "one +1 cube at every probe; E_c and r_half around the moving centre / static values [min, max]",
+    "value": {
+     "single": true,
+     "Ec": [
+      1.0084691514126138,
+      1.023921280248715
+     ],
+     "rhalf": [
+      0.985525088832764,
+      0.9994706755732445
+     ],
+     "near_wall": false
+    },
+    "threshold": {
+     "Ec": [
+      0.9,
+      1.1
+     ],
+     "rhalf": [
+      0.9,
+      1.1
+     ]
+    },
+    "status": "PASS"
+   },
+   {
+    "id": "M3.energy",
+    "desc": "max |H(t) - H(0)| / static energy",
+    "value": 2.8459799288260976e-08,
+    "threshold": 0.001,
+    "status": "PASS"
+   },
+   {
+    "id": "M3.PN",
+    "desc": "Peierls-Nabarro barrier (or upper bound) / E, as in protocol v1",
+    "value": {
+     "amplitude_cells": 0.02448288962244326,
+     "noise_amplitude": 0.0025021763527766213,
+     "detected": true,
+     "barrier_or_bound_over_E": 0.011637343148323516
+    },
+    "threshold": 0.02,
+    "status": "PASS"
+   },
+   {
+    "id": "box",
+    "desc": "identical physical half-box (N - 1)/2 * v for the three resolutions",
+    "value": [
+     4.6000000000000005,
+     4.6,
+     4.6000000000000005
+    ],
+    "threshold": "equal",
+    "status": "PASS"
+   },
+   {
+    "id": "convergence",
+    "desc": "3 resolutions h1 > h2 > h3: |Q(h2) - Q(h3)| <= tol and contraction, for v0, a_phys (quadratic fit, units m_W), mean E_c ratio",
+    "value": {
+     "runs": [
+      "M1",
+      "M2",
+      "M3"
+     ],
+     "h": [
+      0.4,
+      0.26285714285714284,
+      0.19574468085106383
+     ],
+     "v0": {
+      "values_h1_h2_h3": [
+       0.19276835164835163,
+       0.19532835164835163,
+       0.1944870329670329
+      ],
+      "d12": 0.0025600000000000067,
+      "d23": 0.0008413186813187312,
+      "tol": 0.005,
+      "richardson_h2": 0.19343965960868387,
+      "ok": true
+     },
+     "a_phys": {
+      "values_h1_h2_h3": [
+       -0.009910814794961198,
+       -0.008670669931483688,
+       -0.008721693621799115
+      ],
+      "d12": 0.0012401448634775103,
+      "d23": 5.1023690315427084e-05,
+      "tol": 0.002,
+      "richardson_h2": -0.008785213967974315,
+      "ok": true
+     },
+     "Ec_mean": {
+      "values_h1_h2_h3": [
+       1.0162659785713832,
+       1.0171473625569267,
+       1.0178252200045528
+      ],
+      "d12": 0.0008813839855434935,
+      "d23": 0.0006778574476260513,
+      "tol": 0.01,
+      "richardson_h2": 1.0186690974164856,
+      "ok": true
+     }
+    },
+    "threshold": {
+     "v0": 0.005,
+     "a_phys": 0.002,
+     "Ec_mean": 0.01
+    },
+    "status": "PASS"
+   }
+  ]
+ },
+ "motion_table": {
+  "M1": {
+   "h_over_1_m_W": 0.4,
+   "half_box_phys": 4.6000000000000005,
+   "v0": 0.19276835164835163,
+   "a_phys": -0.009910814794961198,
+   "u_quadratic": 0.2171411270436882,
+   "Ec_mean": 1.0162659785713832,
+   "T_phys_window": 7.829787234042554,
+   "n_probes_fit": 40
+  },
+  "M2": {
+   "h_over_1_m_W": 0.26285714285714284,
+   "half_box_phys": 4.6,
+   "v0": 0.19532835164835163,
+   "a_phys": -0.008670669931483688,
+   "u_quadratic": 0.21417093155026398,
+   "Ec_mean": 1.0171473625569267,
+   "T_phys_window": 7.829787234042554,
+   "n_probes_fit": 40
+  },
+  "M3": {
+   "h_over_1_m_W": 0.19574468085106383,
+   "half_box_phys": 4.6000000000000005,
+   "v0": 0.1944870329670329,
+   "a_phys": -0.008721693621799115,
+   "u_quadratic": 0.21442058282896925,
+   "Ec_mean": 1.0178252200045528,
+   "T_phys_window": 7.829787234042554,
+   "n_probes_fit": 41
+  }
+ }
+}
