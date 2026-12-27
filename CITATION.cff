@@ -1,30 +1,28 @@
 cff-version: 1.2.0
-message: Cite the software version you used. Apache-2.0 covers original code and build
-  configuration. CC BY 4.0 covers original documentation and data. Dependencies retain
-  their own licenses.
+message: Cite the software version you checked. Apache-2.0 covers original code and
+  build configuration. CC BY 4.0 covers original documentation and data. Dependencies
+  retain their own licenses.
 type: software
-title: 'Torus Physics: SEED v4.0 — Lean 4 proofs and numerical records'
-version: 4.0.0
+title: 'Torus Physics: SEED v5.0 — Lean 4 model, integration tests and numerical records'
+version: 5.0.0
 authors:
 - family-names: Fiedorowicz
   given-names: Szymon
 license: Apache-2.0
-abstract: Software version 4.0.0 contains the frozen SEED v4.0 Lean 4 project and a
-  checker for the public copy. For the step Q(π/n) with a positive integer n, one example
-  proves that a readout returns after n steps while the initial pair (1, 0) first returns
-  after 2n. The project has 141 local Lean modules. Of 100 core imports, the L7 certificate
-  covers 99 in L0–L7 and L8 is a separate compatibility adapter. The catalogue contains
-  4,593 public results (4,573 theorems and 20 lemmas) and 3,609 cards. The formal checks
-  permit no local axioms or sorryAx. Two registered goals remain open, NonlinearCoupledContinuumGate
-  1 and Nonempty LocalizationCandidate. Standing.literal_gate uses a weaker definition
-  (physicalBindingProved = false). Deriving all physics from one rule remains an open
-  research aim. Six numerical protocols (1B–6B) account for 30 files. The archive retains
-  the historical 1B FAIL (10 inconsistent probes out of 306, zero permitted) and the
-  INCONCLUSIVE physical result of 6B Part II despite a technical PASS. The records document
-  the reported simulations. They do not include every raw run or simulation input. The
-  distribution verifies 169 of 182 original digests directly. Ten descriptions have
-  privacy edits and three working files are omitted. The original freeze list and a
-  copy map identify the differences. All six result JSON files are unchanged.
+abstract: Software version 5.0.0 contains 1,850 production Lean modules with 17,496
+  named results (17,476 theorems and 20 lemmas), 60 separate integration test modules
+  with 1,005 results and a checker for the public copy. The versioned catalogue contains
+  16,512 cards. The unified architecture theorem combines 42 statements under their
+  respective hypotheses. It makes no claim that a single physical trajectory satisfies
+  them all. The frozen audit checked 1,910 modules with the Lean kernel and recorded
+  no local axioms or sorryAx. The registered goals NonlinearCoupledContinuumGate 1 and
+  Nonempty LocalizationCandidate remain open. The catalogue records physicalBindingProved
+  = false. Six numerical protocols cover 30 files. The 1B FAIL and the physical INCONCLUSIVE
+  result of 6B Part II are retained. The source distribution reproduces 1,935 of 1,949
+  original digests. Three companion archives account for four further digests including
+  the expanded catalogue. Ten descriptions have privacy edits. All six result JSON files
+  are unchanged. The simulations are documented without all their raw inputs. The project
+  is a formal and numerical model. Its physical validity remains an empirical question.
 keywords:
 - Lean 4
 - formal verification
